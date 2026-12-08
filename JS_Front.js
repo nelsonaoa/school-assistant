@@ -51,7 +51,8 @@ function getCurrentSchoolKey()
 const SCHOOL_CONFIGS = 
 {
   'lssh': {name: '麗山高中自主學習點名系統',  icon: 'lssh.png'},
-  'cshs': {name: '清水高中選修課程點名系統',  icon: 'cshs.png'}
+  'cshs': {name: '清水高中選修課程點名系統',  icon: 'cshs.png'},
+  'test': {name: '寶可夢道館點名系統',  icon: 'test.png'},
 };
 
 function applySchoolBranding() 
